@@ -23,6 +23,10 @@
   ],
   "rewrites": [
     {
+      "source": "/insights/be-someone-elses-stroke-of-luck",
+      "destination": "/article-stroke-of-luck.html"
+    },
+    {
       "source": "/insights/adults-built-padel-kids-will-build-its-future",
       "destination": "/article-junior-future.html"
     },

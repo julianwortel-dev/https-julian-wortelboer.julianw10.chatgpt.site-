@@ -29,6 +29,119 @@ export type Article = {
 
 export const articles: Article[] = [
 {
+  "slug": "be-someone-elses-stroke-of-luck",
+  "title": "Be Someone Else’s Stroke of Luck",
+  "description": "Success is not only about the opportunities we receive. It is also about the opportunities we create for others.",
+  "category": "Padel Industry & Leadership",
+  "date": "December 11, 2026",
+  "readTime": "5 min read",
+  "author": "Julian Wortelboer",
+  "formatted": true,
+  "keywords": [
+    "leadership",
+    "mentorship",
+    "personal growth",
+    "luck and merit",
+    "gratitude",
+    "padel coaching",
+    "legacy"
+  ],
+  "intro": [
+    "*Success is not only about the opportunities we receive. It is also about the opportunities we create for others.*",
+    "After more than 25 years in professional sports, coaching, business, and leadership, I have come to appreciate something that we sometimes overlook when talking about success: the role of luck.",
+    "Recently, I listened to a fascinating reflection by Santiago Bilinkis about luck, merit, and the circumstances that shape our lives. His message resonated deeply with me, not because it changed my philosophy, but because it reinforced so much of what I believe."
+  ],
+  "sections": [
+    {
+      "heading": "Success Is Never Entirely Our Own",
+      "paragraphs": [
+        "I strongly believe in hard work, discipline, preparation, consistency, and perseverance.",
+        "These principles have guided my entire professional career. However, I also recognize that no one achieves success entirely on their own.",
+        "Throughout our lives, people open doors for us. Someone gives us an opportunity. Someone believes in us before we have proven ourselves. Sometimes, we simply happen to be in the right place at the right time.",
+        "Recognizing these circumstances does not diminish our accomplishments.",
+        "It makes us more human.",
+        "**Confidence allows us to grow. Humility allows us to continue growing.**"
+      ]
+    },
+    {
+      "heading": "Preparation Creates Opportunity",
+      "paragraphs": [
+        "We cannot control luck, but we can influence our ability to recognize and capitalize on opportunities.",
+        "As a coach, I see this every day on the padel court.",
+        "A player cannot control every bounce of the ball, every opponent's decision, or every unexpected situation. What they can control is their preparation, positioning, decision-making, attitude, and response to adversity.",
+        "Life and business are no different.",
+        "The more prepared we are, the better equipped we become to capitalize on opportunities when they appear.",
+        "But preparation alone is not enough. We must remain curious, open-minded, adaptable, and willing to explore possibilities beyond our comfort zone.",
+        "Sometimes, the greatest opportunity is standing right in front of us. We simply need to recognize it."
+      ]
+    },
+    {
+      "heading": "Never Confuse a Good Result with a Good Decision",
+      "paragraphs": [
+        "One of the most important lessons I try to communicate as a coach is that the outcome of a point does not always reflect the quality of the decision.",
+        "A player can make a terrible tactical decision and win the point. Another can make an excellent decision and lose it.",
+        "The same happens in business.",
+        "A successful business does not necessarily mean that every decision was correct. A failed business does not necessarily mean that everyone involved lacked talent, knowledge, or commitment.",
+        "Results matter, but understanding the process behind those results matters even more.",
+        "**Learn from success, but never underestimate what failure can teach you.**"
+      ]
+    },
+    {
+      "heading": "Great Coaches Create Opportunities",
+      "paragraphs": [
+        "Throughout my career, I have believed that coaching is about much more than developing technical and tactical skills.",
+        "It is about developing people.",
+        "Not every talented player receives the same opportunities. Not every young coach has access to the same education, mentorship, resources, or professional connections.",
+        "As leaders, we have the ability to change that.",
+        "We can provide guidance to someone who lacks experience. We can share knowledge that took us decades to acquire. We can introduce people to opportunities they might never have discovered on their own.",
+        "And sometimes, simply believing in someone can change the direction of their life.",
+        "A great coach does not merely identify potential.",
+        "**A great coach creates the conditions for potential to emerge.**"
+      ]
+    },
+    {
+      "heading": "The Responsibility of Success",
+      "paragraphs": [
+        "As we gain experience, recognition, knowledge, and influence, I believe our responsibilities evolve.",
+        "At the beginning of our careers, we focus on proving ourselves, developing our skills, building relationships, and pursuing opportunities.",
+        "But eventually, an equally important question emerges:",
+        "What are we doing with everything we have learned and everything we have achieved?",
+        "Success should not become an excuse for arrogance. It should become an opportunity for contribution.",
+        "The knowledge we accumulate has greater value when we share it.",
+        "The relationships we develop have greater value when we connect others.",
+        "The opportunities we receive have greater value when we create new opportunities for someone else."
+      ]
+    },
+    {
+      "heading": "Be Someone Else’s Stroke of Luck",
+      "paragraphs": [
+        "Think about the people who helped shape your life.",
+        "Perhaps it was a teacher, a coach, a mentor, a family member, or someone who offered you an opportunity when nobody else did.",
+        "They may never fully understand the impact they had on your life.",
+        "And perhaps you will never have the opportunity to repay them directly.",
+        "But you can pass it forward.",
+        "Give someone their first opportunity. Mentor a young professional. Share your experience. Make an introduction. Encourage someone who is struggling. Believe in someone before they believe in themselves.",
+        "You never know when a small gesture on your part might become a turning point in someone else's life."
+      ]
+    },
+    {
+      "heading": "A Legacy Beyond Personal Success",
+      "paragraphs": [
+        "I am proud of what I have accomplished throughout my career, but I do not want my legacy to be measured exclusively by my professional achievements.",
+        "I want it to be measured by the people I have helped, the coaches I have educated, the opportunities I have created, and the positive contribution I have made to the sport I love.",
+        "That is the philosophy behind everything I do:",
+        "**Develop the player. Empower the person. Grow the sport.**",
+        "Personal success is rewarding.",
+        "Helping others succeed is meaningful.",
+        "Creating opportunities that continue to benefit others long after we are gone — that is legacy.",
+        "So, as you begin your next chapter, ask yourself a simple question:",
+        "**Whose stroke of luck can I be today?**"
+      ]
+    }
+  ],
+  "source": "This article was inspired by Santiago Bilinkis and his reflection on luck, merit, and opportunity, Por qué a algunos todo les sale bien, and by my own experiences throughout my professional journey."
+},
+{
   "slug": "adults-built-padel-kids-will-build-its-future",
   "title": "Adults Built Padel. Kids Will Build Its Future.",
   "description": "Why junior development, qualified coaches and the rise of country club padel could unlock the sport’s next wave of global growth.",
