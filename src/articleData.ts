@@ -25,6 +25,7 @@ export type Article = {
   imageCaption?: string;
   imageSourceUrl?: string;
   imageDimensions?: { width: number; height: number };
+  imagePlacement?: "beforeIntro";
 };
 
 export const articles: Article[] = [
@@ -186,6 +187,11 @@ export const articles: Article[] = [
   "description": "Success is not only about the opportunities we receive. It is also about the opportunities we create for others.",
   "category": "Padel Industry & Leadership",
   "date": "December 11, 2026",
+  "updatedDate": "December 25, 2026",
+  "image": "/assets/insights/be-someone-elses-stroke-of-luck.jpg",
+  "imageAlt": "Julian Wortelboer mentoring a padel player — Be Someone Else’s Stroke of Luck",
+  "imageDimensions": { "width": 1200, "height": 628 },
+  "imagePlacement": "beforeIntro",
   "readTime": "5 min read",
   "author": "Julian Wortelboer",
   "formatted": true,
