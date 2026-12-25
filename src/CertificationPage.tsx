@@ -56,7 +56,7 @@ export default function CertificationPage() {
         <a className="button" href={course}>Join Our Global Coaching Community →</a>
         <p>Start with the Padel Smash Academy coaching certification.</p>
       </section>
-      <p><a href="/padel-coaching-miami">Explore coaching with Julian</a> · <a href="/">Back to home</a></p>
+      <p><a href="/padel-coaching-miami">Explore coaching with Julian</a> · <a href="/">Back to home</a> · <a href="https://x.com/julianw10" target="_blank" rel="noopener noreferrer">Follow Julian on X</a> · <a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">The Padel Playbook on Substack</a></p>
     </article>
   </main>;
 }

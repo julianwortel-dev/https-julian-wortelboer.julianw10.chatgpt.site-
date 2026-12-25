@@ -130,7 +130,7 @@ footer .brand img { mix-blend-mode:normal; background:transparent; }
 footer .footer-wordmark { width:max-content; }
 footer .footer-wordmark img.wordmark { width:180px; height:66px; }
 footer>p { text-align:center; margin:0; color:var(--muted); text-transform:uppercase; font-size:10px; letter-spacing:.12em; }
-footer>div:last-child { display:flex; gap:25px; justify-content:flex-end; font-size:12px; }
+footer>div:last-child { display:flex; flex-wrap:wrap; gap:10px 20px; justify-content:flex-end; font-size:12px; }
 
 .contact-page { min-height:100vh; display:flex; flex-direction:column; }
 .contact-page .site-header { position:relative; }
@@ -399,3 +399,5 @@ footer>div:last-child { display:flex; gap:25px; justify-content:flex-end; font-s
 .newsletter-kit-form form { max-width: 100%; }
 .newsletter-kit-form iframe { max-width: 100%; }
 @media (max-width: 560px) { .newsletter-kit-form { padding: 14px; } }
+
+.newsletter-platform-link{margin-top:15px!important;font-size:.88rem!important}.newsletter-platform-link a{display:inline-flex;align-items:center;gap:6px;text-decoration:underline;text-underline-offset:3px;font-weight:600}

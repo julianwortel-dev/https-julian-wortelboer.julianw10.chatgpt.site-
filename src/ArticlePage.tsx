@@ -133,8 +133,8 @@ export default function ArticlePage({ pathname = typeof window === 'undefined' ?
     mainEntityOfPage: articleUrl,
     isPartOf: { '@id': 'https://www.julianwortelboer.com/insights#collection' },
     author: article.author
-      ? article.author.split(' & ').map((name) => ({ '@type': 'Person', name, ...(name === 'Julian Wortelboer' ? { url: 'https://www.julianwortelboer.com/about-julian-wortelboer' } : {}) }))
-      : { '@type': 'Person', name: 'Julian Wortelboer', url: 'https://www.julianwortelboer.com/about-julian-wortelboer', sameAs: ['https://www.linkedin.com/in/julianwortelboer', 'https://www.instagram.com/julianwortelboer/', 'https://www.youtube.com/@padelsmashtv'] },
+      ? article.author.split(' & ').map((name) => ({ '@type': 'Person', name, ...(name === 'Julian Wortelboer' ? { '@id': 'https://www.julianwortelboer.com/#julian-wortelboer', url: 'https://www.julianwortelboer.com/about-julian-wortelboer', sameAs: ['https://www.linkedin.com/in/julianwortelboer/', 'https://www.instagram.com/julianwortelboer/', 'https://x.com/julianw10', 'https://substack.com/@julianwortelboer'] } : {}) }))
+      : { '@type': 'Person', name: 'Julian Wortelboer', ...{ '@id': 'https://www.julianwortelboer.com/#julian-wortelboer', url: 'https://www.julianwortelboer.com/about-julian-wortelboer', sameAs: ['https://www.linkedin.com/in/julianwortelboer/', 'https://www.instagram.com/julianwortelboer/', 'https://www.youtube.com/@padelsmashtv', 'https://x.com/julianw10', 'https://substack.com/@julianwortelboer'] } },
     publisher: { '@type': 'Person', name: 'Julian Wortelboer', url: 'https://www.julianwortelboer.com/', image: 'https://www.julianwortelboer.com/assets/julian-portrait.webp' },
   };
 
@@ -177,6 +177,8 @@ export default function ArticlePage({ pathname = typeof window === 'undefined' ?
             <div className="article-social-links" aria-label="Follow Julian Wortelboer">
               <span>Follow Julian</span>
               <a href="https://www.instagram.com/julianwortelboer/" target="_blank" rel="noreferrer">Instagram <ArrowRight size={15} /></a>
+              <a href="https://x.com/julianw10" target="_blank" rel="noopener noreferrer">X (Twitter) <ArrowRight size={15} /></a>
+              <a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Substack <ArrowRight size={15} /></a>
               <a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">YouTube <ArrowRight size={15} /></a>
             </div>
             {promoteBlueprint ? (
@@ -204,7 +206,7 @@ export default function ArticlePage({ pathname = typeof window === 'undefined' ?
 
       <footer>
         <div className="brand footer-wordmark"><img className="wordmark" src="/assets/julian-wordmark-transparent.webp" alt="Julian Wortelboer" /></div><p>Padel strategy · Operations · Leadership</p>
-        <div><a href="/padel-coach-certification">Coach Certification</a><a href="/padel-club-growth-roadmap">Club Roadmap</a><a href="https://ai360.julianwortelboer.com/" target="_blank" rel="noopener noreferrer">Padel AI 360</a><a href="/insights">Insights</a><a href="/newsletter">Newsletter</a><a href="https://www.linkedin.com/in/julianwortelboer" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.instagram.com/julianwortelboer/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">YouTube</a></div>
+        <div><a href="/padel-coach-certification">Coach Certification</a><a href="/padel-club-growth-roadmap">Club Roadmap</a><a href="https://ai360.julianwortelboer.com/" target="_blank" rel="noopener noreferrer">Padel AI 360</a><a href="/insights">Insights</a><a href="/newsletter">Newsletter</a><a href="https://www.linkedin.com/in/julianwortelboer" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.instagram.com/julianwortelboer/" target="_blank" rel="noreferrer">Instagram</a><a href="https://x.com/julianw10" target="_blank" rel="noopener noreferrer">X (Twitter)</a><a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a><a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">YouTube</a></div>
       </footer>
     </main>
   );

@@ -27,11 +27,11 @@ export default function NewsletterPage() {
       <section className="newsletter-bottom">
         <h2>Knowledge grows when we share it.</h2>
         <p>My Insights remain free for everyone. Subscribe to receive a weekly perspective, a practical tip, and a link to the full article—directly from me.</p>
-        <a href="/insights">Explore the Insights →</a>
+        <a href="/insights">Explore the Insights →</a><p className="newsletter-platform-link"><a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Read The Padel Playbook on Substack →</a></p>
       </section>
       <footer>
         <div className="brand footer-wordmark"><img className="wordmark" src="/assets/julian-wordmark-transparent.webp" alt="Julian Wortelboer" /></div><p>Develop the player. Empower the person. Grow the sport.</p>
-        <div><a href="/">Home</a><a href="/insights">Insights</a><a href="/contact">Contact</a></div>
+        <div><a href="/">Home</a><a href="/insights">Insights</a><a href="/contact">Contact</a><a href="https://x.com/julianw10" target="_blank" rel="noopener noreferrer">X (Twitter)</a><a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a></div>
       </footer>
     </main>
   );

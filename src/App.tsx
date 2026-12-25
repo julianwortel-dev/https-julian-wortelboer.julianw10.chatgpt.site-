@@ -170,7 +170,7 @@ export default function Home() {
 
       <section className="newsletter-promo section" aria-label="The Padel Playbook newsletter">
         <div className="section-label">A free weekly newsletter</div>
-        <div className="section-heading"><h2>The Padel <em>Playbook.</em></h2><div><p>Join me for practical weekly insights into padel coaching, club development, management, and the future of our sport.</p><a className="button button-primary" href="/newsletter">Subscribe free <ArrowRight size={18} /></a></div></div>
+        <div className="section-heading"><h2>The Padel <em>Playbook.</em></h2><div><p>Join me for practical weekly insights into padel coaching, club development, management, and the future of our sport.</p><a className="button button-primary" href="/newsletter">Subscribe free <ArrowRight size={18} /></a><p className="newsletter-platform-link"><a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Read The Padel Playbook on Substack <ArrowRight size={16} /></a></p></div></div>
       </section>
       <section className="contact" id="contact">
         <p className="eyebrow"><span /> Miami · Available for select projects worldwide</p>
@@ -181,7 +181,7 @@ export default function Home() {
 
       <footer>
         <div className="brand footer-wordmark"><img className="wordmark" src="/assets/julian-wordmark-transparent.webp" alt="Julian Wortelboer" /></div><p>Padel strategy · Operations · Leadership</p>
-        <div><a href="/padel-coaching-miami">Coaching</a><a href="/padel-coach-certification">Coach Certification</a><a href="/padel-club-growth-roadmap">Club Roadmap</a><a href="https://ai360.julianwortelboer.com/" target="_blank" rel="noopener noreferrer">Padel AI 360</a><a href="/insights">Insights</a><a href="/newsletter">Newsletter</a><a href="https://www.linkedin.com/in/julianwortelboer" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.instagram.com/julianwortelboer/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">YouTube</a><a href="#top">Back to top ↑</a></div>
+        <div><a href="/padel-coaching-miami">Coaching</a><a href="/padel-coach-certification">Coach Certification</a><a href="/padel-club-growth-roadmap">Club Roadmap</a><a href="https://ai360.julianwortelboer.com/" target="_blank" rel="noopener noreferrer">Padel AI 360</a><a href="/insights">Insights</a><a href="/newsletter">Newsletter</a><a href="https://www.linkedin.com/in/julianwortelboer" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://www.instagram.com/julianwortelboer/" target="_blank" rel="noreferrer">Instagram</a><a href="https://x.com/julianw10" target="_blank" rel="noopener noreferrer">X (Twitter)</a><a href="https://julianwortelboer.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a><a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">YouTube</a><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
   );
