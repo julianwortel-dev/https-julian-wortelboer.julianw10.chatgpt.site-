@@ -2,13 +2,13 @@ import { ArrowDownRight, ArrowRight, Check, Menu } from 'lucide-react';
 import type { CSSProperties } from 'react';
 
 const projects = [
-  { name: 'ICON Padel Club', place: 'Miami, Florida', number: '01', note: 'Luxury club operations & development', url: 'https://iconpadelclub.com/' },
+  { name: 'ICON Padel Club', place: 'Miami, Florida', number: '01', note: 'Chief Padel Officer · Club operations & development', url: 'https://iconpadelclub.com/' },
   { name: 'Unico Club', place: 'Weston, Florida', number: '02', note: 'Club Consultant & Developer', url: 'https://www.unico.club/' },
   { name: 'Ultra Padel Club', place: 'Miami, Florida', number: '03', note: 'Chief Padel Officer · Club & Program Developer', url: 'https://ultrapadelclub.com/' },
-  { name: 'Park Padel', place: 'San Francisco, California', number: '04', note: 'Club strategy & operating model', url: 'https://parkpadel.com/' },
+  { name: 'Park Padel', place: 'San Francisco, California', number: '04', note: 'Chief Padel Strategist · Club operations & growth', url: 'https://parkpadel.com/' },
   { name: 'Wynwood Padel Club', place: 'Miami, Florida', number: '05', note: 'Program Director & Academy Developer', url: 'https://www.wynwoodpadelmiami.com/' },
   { name: 'Padel Club Maracaibo', place: 'Maracaibo, Venezuela', number: '06', note: 'Club Consultant & Program Developer', url: 'https://www.padelclubmcbo.com/' },
-  { name: 'The Ocean Club', place: 'Key Biscayne, Florida', number: '07', note: 'Director of Racquet Sports', url: 'https://oceanclubkeybiscayne.org/home' },
+  { name: 'The Ocean Club', place: 'Key Biscayne, Florida', number: '07', note: 'Director of Racquets, Fitness & Youth', url: 'https://oceanclubkeybiscayne.org/home' },
 ];
 
 const services = [
@@ -96,11 +96,11 @@ export default function Home() {
         </div>
         <div className="about-copy">
           <div className="section-label">Meet Julian</div><h2>Performance, with <em>purpose.</em></h2>
-          <p className="lead">Julian Wortelboer is a padel club strategist, operator and Master Coach helping shape the professional future of the sport.</p>
-          <p>His perspective combines decades in elite racquet sports with hands-on experience in club development, financial planning, programming, brand building and team leadership.</p>
+          <p className="lead">Julian Wortelboer is a Miami-based certified Padel Master Coach, Chief Padel Officer and club operations executive at ICON Padel Club, padel club consultant, coach educator and author with more than 25 years of racquet-sports leadership.</p>
+          <p>His experience connects padel club development, business development, budgeting, programming, member experience, team leadership and coach education. He holds a Master’s Certificate in Racquet Sports Management from the University of Florida and is a former President of the Padel Coaches Association.</p>
           <p>He is the author of <em>Mastering the Art of Coaching Padel</em> and <a href="https://www.amazon.com/dp/0578348446" target="_blank" rel="noopener noreferrer"><em>Good to Great Coaching: The Science and Philosophy Behind an Effective and Successful Coach</em></a>.</p>
           <p><a href="/about-julian-wortelboer">Read more about Julian’s experience and approach →</a></p>
-          <blockquote>“Develop the club. Empower the coach. Grow padel.”</blockquote>
+          <blockquote>“Develop the coach. Empower the club. Grow padel.”</blockquote>
           <div className="checks">
             <span><Check size={16} /> Club development & operations</span><span><Check size={16} /> Padel Master Coach</span>
             <span><Check size={16} /> Author & educator</span><span><Check size={16} /> Padel Smash co-founder</span>
