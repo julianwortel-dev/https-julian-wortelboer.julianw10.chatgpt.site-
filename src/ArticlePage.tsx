@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { articleBySlug, articles, type Article } from './articleData';
 
-const bookUrl = 'https://www.amazon.com/MASTERING-ART-COACHING-PADEL-Methodology-ebook/dp/B0H8R4336Q/';
+const bookUrl = 'https://www.amazon.com/dp/B0H8R4336Q';
 const bookTitle = 'Mastering the Art of Coaching Padel';
 const coachingCertificationUrl = 'https://padelsmashgroup.com/';
 
@@ -14,7 +14,7 @@ function ArticleText({ text }: { text: string }) {
   return <>{text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).map((part, index) => {
     if (part.startsWith('**') && part.endsWith('**')) return <strong key={index}>{part.slice(2, -2)}</strong>;
     if (part.startsWith('*') && part.endsWith('*')) return <em key={index}>{part.slice(1, -1)}</em>;
-    return part;
+    return <BookLinkedText key={index} text={part} />;
   })}</>;
 }
 
@@ -187,7 +187,7 @@ export default function ArticlePage({ pathname = typeof window === 'undefined' ?
             ) : (
               <div className="article-resource-cta">
                 <a className="article-resource-cover" href={bookUrl} target="_blank" rel="noreferrer"><img src="/assets/resources/mastering-coaching-padel-cover.webp" alt="Mastering the Art of Coaching Padel book by Julian Wortelboer" width="1066" height="1600" loading="lazy" /></a>
-                <div><p className="article-resource-label">Take your coaching skills to the next level</p><h2>Master the Art of Coaching Padel</h2><p className="article-resource-description">A global methodology for developing players, empowering coaches and growing the sport.</p><a className="button button-light" href={bookUrl} target="_blank" rel="noreferrer">Purchase the book <ArrowRight size={18} /></a></div>
+                <div><p className="article-resource-label">Take your coaching skills to the next level</p><h2>Mastering the Art of Coaching Padel</h2><p className="article-resource-description">Beyond teaching shots. Develop players, educate coaches and raise the professional standard with Julian Wortelboer's structured coaching methodology. Learn to diagnose before correcting, connect technique with tactics, and create purposeful training sessions.</p><a className="button button-light" href={bookUrl} target="_blank" rel="noreferrer">Get your copy on Amazon <ArrowRight size={18} /></a></div>
               </div>
             )}
           </div>

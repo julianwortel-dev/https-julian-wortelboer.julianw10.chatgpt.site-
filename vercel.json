@@ -23,6 +23,10 @@
   ],
   "rewrites": [
     {
+      "source": "/insights/great-padel-players-vs-great-padel-coaches",
+      "destination": "/article-great-padel-coaches.html"
+    },
+    {
       "source": "/insights/be-someone-elses-stroke-of-luck",
       "destination": "/article-stroke-of-luck.html"
     },

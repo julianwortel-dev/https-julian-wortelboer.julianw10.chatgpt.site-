@@ -29,6 +29,158 @@ export type Article = {
 
 export const articles: Article[] = [
 {
+  "slug": "great-padel-players-vs-great-padel-coaches",
+  "title": "Great Padel Players Don't Automatically Make Great Padel Coaches",
+  "description": "Playing, teaching and developing people are different skills. Julian Wortelboer explains how structured padel coaching methodology helps coaches diagnose, communicate and develop independent players.",
+  "category": "Coaching & Player Development",
+  "date": "December 25, 2026",
+  "readTime": "7 min read",
+  "author": "Julian Wortelboer",
+  "formatted": true,
+  "keywords": [
+    "padel coaching methodology",
+    "padel coach education",
+    "professional padel coaching",
+    "player development",
+    "Three Pillars of Padel Development",
+    "52 Shots of Padel",
+    "Mastering the Art of Coaching Padel"
+  ],
+  "image": "/assets/carousel/coaching-wide.webp",
+  "imageAlt": "Coaching on a padel court",
+  "imageCaption": "Playing the game, teaching the game and developing people are three very different skills.",
+  "intro": [
+    "*Playing the game, teaching the game and developing people are three very different skills.*",
+    "One of the biggest misconceptions in the padel industry is that being a great player automatically qualifies someone to become a great coach.",
+    "It doesn't.",
+    "After more than 25 years in professional racquet sports, coaching, coach education and club development, I have learned that playing ability and coaching ability are two very different competencies.",
+    "A great player knows how to execute. A great coach understands how to help someone else execute. An exceptional coach understands why that person is struggling, how they learn and what they need to become better.",
+    "That is why I wrote Mastering the Art of Coaching Padel: to give coaches a structured methodology for turning knowledge into meaningful player development."
+  ],
+  "sections": [
+    {
+      "heading": "1. Knowing How to Play Is Not Knowing How to Teach",
+      "paragraphs": [
+        "Many experienced players execute shots instinctively. Their movements, positioning and decision-making have become automatic through years of practice and competition.",
+        "However, when they transition into coaching, they must learn to break those automatic processes into understandable, teachable and progressive steps.",
+        "Executing a bandeja effectively is one thing. Understanding why a student cannot execute it is something entirely different.",
+        "Is the problem footwork, preparation, contact point, balance, shot selection or understanding the tactical purpose of the shot?",
+        "The ability to identify the underlying problem is what separates instruction from effective coaching."
+      ]
+    },
+    {
+      "heading": "2. Diagnose Before You Correct",
+      "paragraphs": [
+        "One of the fundamental principles of my coaching methodology is observation before correction. Too often, coaches correct what they see without understanding what caused it.",
+        "A technical mistake may originate from poor positioning, inadequate preparation, incorrect anticipation or even a misunderstanding of the tactical situation.",
+        "Correcting the symptom without addressing the cause rarely produces sustainable improvement. A coach must become an investigator before becoming an instructor.",
+        "**Observe. Diagnose. Prioritize. Correct. Reinforce.**"
+      ],
+      "visual": {
+        "src": "/assets/insights/coaching-eye/diagnose-v2.jpg",
+        "alt": "Padel coaching observation and diagnosis",
+        "caption": "Identify the cause before correcting the symptom."
+      }
+    },
+    {
+      "heading": "3. The Three Fundamentals of Player Development",
+      "paragraphs": [
+        "Throughout my career, I have developed a coaching philosophy based on three interconnected fundamentals:",
+        "**Technical Fundamentals — How.** Understanding how to execute each shot efficiently, consistently and effectively.",
+        "**Physical Fundamentals — Ability.** Developing the coordination, balance, footwork, mobility and physical capabilities necessary to execute the shot.",
+        "**Tactical Fundamentals — When and Why.** Understanding when to use a particular shot, why it is appropriate and how it contributes to winning the point.",
+        "These three fundamentals cannot be developed independently. A player may have excellent technique but poor tactical understanding. Another may understand the correct tactical decision but lack the physical or technical ability to execute it.",
+        "Our responsibility as coaches is to connect all three."
+      ]
+    },
+    {
+      "heading": "4. Methodology Is What Turns Knowledge Into Education",
+      "paragraphs": [
+        "When I developed the Padel Smash coaching methodology, I wanted to move beyond simply teaching individual shots.",
+        "Our methodology is structured around the 52 shots of padel, their technical execution, tactical application and the transitions between them.",
+        "Padel is not a collection of isolated shots. It is a continuous sequence of decisions, movements, positioning and transitions.",
+        "A structured methodology, as I explain in Mastering the Art of Coaching Padel, gives coaches the ability to:",
+        "Without methodology, coaching can become a collection of drills rather than a structured development process.",
+        "**Keeping players busy is not the same as making players better.**"
+      ],
+      "list": {
+        "after": 4,
+        "items": [
+          "Identify and prioritize player weaknesses.",
+          "Establish logical learning progressions.",
+          "Design purposeful training sessions.",
+          "Connect technical execution with tactical decisions.",
+          "Adapt instruction to individual learning needs.",
+          "Measure meaningful player improvement."
+        ]
+      }
+    },
+    {
+      "heading": "5. Communication Is a Coaching Skill",
+      "paragraphs": [
+        "Not every player learns in the same way. Some benefit from a visual demonstration, while others respond to verbal explanations, physical sensations, analogies or guided discovery.",
+        "An effective coach adapts communication to the student rather than expecting every student to adapt to the coach.",
+        "Sometimes, the most effective correction is not another explanation. It is a better question.",
+        "*What did you see?*",
+        "*Why did you choose that shot?*",
+        "*Where were your opponents positioned?*",
+        "The objective is not to create players who depend on their coach for every answer. It is to develop players capable of finding their own answers."
+      ],
+      "visual": {
+        "src": "/assets/insights/member-experience/lesson-demonstrate.jpg",
+        "alt": "On-court coaching demonstration",
+        "caption": "Adapt the message to the player and encourage independent thinking."
+      }
+    },
+    {
+      "heading": "6. The Best Coaches Never Stop Being Students",
+      "paragraphs": [
+        "Playing experience is valuable. Competitive experience is valuable. Technical knowledge is valuable. But none of these replaces continuous coach education.",
+        "Great coaches remain curious, humble and willing to challenge their own methods. They understand that coaching is a profession that requires ongoing development, not simply a natural transition from a playing career.",
+        "A coaching certification should not represent the end of an educational journey. It should represent the beginning."
+      ]
+    },
+    {
+      "heading": "7. Why I Wrote Mastering the Art of Coaching Padel",
+      "paragraphs": [
+        "I wrote Mastering the Art of Coaching Padel because I believe our industry needs more than talented players transitioning into coaching. It needs educated professionals with structured methodologies, strong communication skills and a genuine understanding of player development.",
+        "Designed for aspiring coaches, experienced professionals, racquet sports directors and club owners, the book explores the principles, methodology and professional responsibilities behind effective padel coaching.",
+        "My mission is not simply to teach coaches how to teach padel. It is to help them understand how to develop people through padel.",
+        "My objective is to help coaches become better observers, educators, communicators and leaders. The future of padel depends on the quality of its coaches.",
+        "Invest in your education. Elevate your coaching. Make a lasting impact."
+      ],
+      "visual": {
+        "src": "/assets/insights/mastering-coaching-padel-banner.jpg",
+        "alt": "Mastering the Art of Coaching Padel by Julian Wortelboer, available on Amazon",
+        "caption": "Mastering the Art of Coaching Padel — get your copy on Amazon.",
+        "sourceUrl": "https://www.amazon.com/dp/B0H8R4336Q",
+        "width": 1600,
+        "height": 837
+      }
+    },
+    {
+      "heading": "Final Thoughts",
+      "paragraphs": [
+        "A great player can inspire through performance. A great coach can transform someone through education. Both are valuable, but they are not interchangeable.",
+        "As padel continues to expand globally, we have an opportunity—and a responsibility—to establish a higher professional standard for coaching.",
+        "Let's not simply develop more padel players. Let's develop better padel coaches.",
+        "**Develop the player. Empower the coach. Grow padel.**"
+      ]
+    }
+  ],
+  "source": "Continue your coaching education with Mastering the Art of Coaching Padel, available on Amazon.",
+  "related": [
+    "three-pillars-of-padel-development",
+    "52-shots-of-padel-complete-coaching-system",
+    "padel-coach-certification-checklist",
+    "explain-observe-diagnose-correct-padel-coaching-system"
+  ],
+  "imageDimensions": {
+    "width": 1200,
+    "height": 675
+  }
+},
+{
   "slug": "be-someone-elses-stroke-of-luck",
   "title": "Be Someone Else’s Stroke of Luck",
   "description": "Success is not only about the opportunities we receive. It is also about the opportunities we create for others.",
