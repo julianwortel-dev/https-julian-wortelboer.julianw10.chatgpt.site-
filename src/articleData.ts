@@ -1107,7 +1107,7 @@ export const articles: Article[] = [
     {
       "heading": "About the Author",
       "paragraphs": [
-        "Julian Wortelboer is a certified Padel Master Coach, Chief Padel Officer & Director of Operations at ICON Padel Club, and Co-Founder of Padel Smash TV and Padel Smash Academy. A former professional padel and tennis player with more than 25 years of experience in racquet sports management, coaching and club development, he is dedicated to elevating the sport through coach education, sustainable business strategies and player development."
+        "Julian Wortelboer is a certified Padel Master Coach, Chief Padel Officer & Business Development at ICON Padel Club, and Co-Founder of Padel Smash Academy and Padel Smash TV. A former professional padel and tennis player with more than 25 years of experience in racquet sports management, coaching and club development, he is dedicated to elevating the sport through coach education, sustainable business strategies and player development."
       ]
     }
   ],
@@ -1895,7 +1895,7 @@ export const articles: Article[] = [
         'This is not a trend to wait out, and it is not table stakes yet. The clubs that build this operational discipline early will not simply run more efficiently. They will set a service standard against which the rest of the market is judged.',
       ]},
     ],
-    source: 'Julian Wortelboer is a certified Padel Master Coach and Chief Padel Officer of Icon Padel Club, where this AI operations system is currently live across customer service, supply ordering, and vendor communication. More on building a modern padel club operation in Mastering the Art of Coaching Padel.',
+    source: 'Julian Wortelboer is a certified Padel Master Coach and Chief Padel Officer & Business Development at ICON Padel Club, where this AI operations system is currently live across customer service, supply ordering, and vendor communication. More on building a modern padel club operation in Mastering the Art of Coaching Padel.',
   },
   {
     slug: 'if-you-build-it-they-might-not-come',

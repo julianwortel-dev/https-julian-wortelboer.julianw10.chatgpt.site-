@@ -83,7 +83,7 @@ export default function CoachingPage() {
       <div className="coaching-system-copy">
         <p className="section-label light">The Padel Smash Academy difference</p>
         <h2>The 52 Shots of Padel.<br /><em>A complete development system.</em></h2>
-        <p>I am the co-founder of Padel Smash Academy and the creator of its coaching methodology—the backbone of a global coaching platform with more than 400 certified coaches worldwide.</p>
+        <p>I co-founded Padel Smash Academy and Padel Smash TV and created the Academy’s coaching methodology—the backbone of a global coaching platform with more than 400 certified coaches worldwide.</p>
         <p>Our methodology is built around the 52 Shots of Padel: how to teach each shot correctly, how shots transition into one another, and how technical, physical and tactical fundamentals work together. Without those three foundations, a player cannot develop the game properly.</p>
         <div className="coaching-system-links"><a href={academyUrl} target="_blank" rel="noreferrer">Explore coach certification <ArrowRight size={18} /></a><a href={bookUrl} target="_blank" rel="noreferrer">Discover the methodology in my book <ArrowRight size={18} /></a></div>
       </div>

@@ -2,7 +2,7 @@ import { ArrowDownRight, ArrowRight, Check, Menu } from 'lucide-react';
 import type { CSSProperties } from 'react';
 
 const projects = [
-  { name: 'ICON Padel Club', place: 'Miami, Florida', number: '01', note: 'Chief Padel Officer · Club operations & development', url: 'https://iconpadelclub.com/' },
+  { name: 'ICON Padel Club', place: 'Miami, Florida', number: '01', note: 'Chief Padel Officer & Business Development', url: 'https://iconpadelclub.com/' },
   { name: 'Unico Club', place: 'Weston, Florida', number: '02', note: 'Club Consultant & Developer', url: 'https://www.unico.club/' },
   { name: 'Ultra Padel Club', place: 'Miami, Florida', number: '03', note: 'Chief Padel Officer · Club & Program Developer', url: 'https://ultrapadelclub.com/' },
   { name: 'Park Padel', place: 'San Francisco, California', number: '04', note: 'Chief Padel Strategist · Club operations & growth', url: 'https://parkpadel.com/' },
@@ -96,14 +96,14 @@ export default function Home() {
         </div>
         <div className="about-copy">
           <div className="section-label">Meet Julian</div><h2>Performance, with <em>purpose.</em></h2>
-          <p className="lead">Julian Wortelboer is a Miami-based certified Padel Master Coach, Chief Padel Officer and club operations executive at ICON Padel Club, padel club consultant, coach educator and author with more than 25 years of racquet-sports leadership.</p>
+          <p className="lead">Julian Wortelboer is a Miami-based certified Padel Master Coach, Chief Padel Officer & Business Development at ICON Padel Club, padel club consultant, coach educator and author with more than 25 years of racquet-sports leadership.</p>
           <p>His experience connects padel club development, business development, budgeting, programming, member experience, team leadership and coach education. He holds a Master’s Certificate in Racquet Sports Management from the University of Florida and is a former President of the Padel Coaches Association.</p>
           <p>He is the author of <em>Mastering the Art of Coaching Padel</em> and <a href="https://www.amazon.com/dp/0578348446" target="_blank" rel="noopener noreferrer"><em>Good to Great Coaching: The Science and Philosophy Behind an Effective and Successful Coach</em></a>.</p>
           <p><a href="/about-julian-wortelboer">Read more about Julian’s experience and approach →</a></p>
           <blockquote>“Develop the coach. Empower the club. Grow padel.”</blockquote>
           <div className="checks">
             <span><Check size={16} /> Club development & operations</span><span><Check size={16} /> Padel Master Coach</span>
-            <span><Check size={16} /> Author & educator</span><span><Check size={16} /> Padel Smash co-founder</span>
+            <span><Check size={16} /> Author & educator</span><span><Check size={16} /> Co-Founder of Padel Smash Academy & Padel Smash TV</span>
           </div>
         </div>
       </section>
@@ -115,7 +115,7 @@ export default function Home() {
         </div>
         <div className="media-copy">
           <div className="section-label light">Ideas that move the sport</div><h2>Teaching at <em>global scale.</em></h2>
-          <p>Through Padel Smash Academy, books, certification and media, Julian shares the frameworks that help players, coaches and operators raise their game. Certifying padel coaches worldwide is one of the most important parts of this work.</p>
+          <p>Through Padel Smash Academy and Padel Smash TV, books, certification and media, Julian shares the frameworks that help players, coaches and operators raise their game. Certifying padel coaches worldwide is one of the most important parts of this work.</p>
           <div className="media-links"><a href="https://padelsmashgroup.com/" target="_blank" rel="noreferrer">Padel Smash Academy <ArrowDownRight size={19} /></a><a href="https://padelsmashgroup.com/" target="_blank" rel="noreferrer">The Leading Padel Coaching Certification Worldwide — Register <ArrowDownRight size={19} /></a><a href="https://www.amazon.com/MASTERING-ART-COACHING-PADEL-Methodology-ebook/dp/B0H8R4336Q/" target="_blank" rel="noreferrer">Mastering the Art of Coaching Padel <ArrowDownRight size={19} /></a><a href="https://www.youtube.com/@padelsmashtv" target="_blank" rel="noreferrer">Padel Smash TV — #1 Padel Channel Worldwide · 1M+ Subscribers <ArrowDownRight size={19} /></a></div>
         </div>
       </section>
