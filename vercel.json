@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/about-1",
+      "destination": "/about-julian-wortelboer",
+      "permanent": true
+    },
+    {
       "source": "/about",
       "destination": "/about-julian-wortelboer",
       "permanent": true
