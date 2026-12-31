@@ -45,7 +45,7 @@ export default function Home() {
           <p className="hero-intro">I help investors, operators and coaches turn ambitious padel concepts into distinctive, profitable clubs and coaching programs—built to perform and succeed from day one.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#contact">Discuss your project <ArrowRight size={18} /></a>
-            <a className="text-link" href="#work">Explore selected work <ArrowDownRight size={17} /></a>
+            <a className="text-link" href="/padel-club-investment-guide">Get the free club investment guide <ArrowDownRight size={17} /></a>
           </div>
         </div>
         <div className="hero-visual">
@@ -124,9 +124,10 @@ export default function Home() {
         <div className="section-label">Frameworks built from experience</div>
         <div className="section-heading">
           <h2 id="resources-title">Tools for better coaches.<br /><em>Systems for stronger clubs.</em></h2>
-          <p>Two practical resources shaped by Julian’s experience developing players, coaches and padel operations around the world.</p>
+          <p>Three practical resources shaped by Julian’s experience developing players, coaches and padel operations around the world.</p>
         </div>
         <div className="resource-grid">
+          <article className="resource-card resource-card-guide"><a className="resource-cover" href="/padel-club-investment-guide" aria-label="Get the free padel club investment guide"><img src="/assets/resources/padel-investment-guide-cover.webp" alt="The 10 Costliest Mistakes When Opening a Padel Club by Julian Wortelboer" width="850" height="1100" loading="lazy" /></a><div className="resource-copy"><span>Free guide · For investors and future club owners</span><h3>The 10 Costliest Mistakes When Opening a Padel Club.</h3><p>17 pages of practical advice, illustrative financial scenarios, seven decision gates and a 20-question readiness assessment.</p><a className="button button-primary" href="/padel-club-investment-guide">Get the free guide <ArrowRight size={18} /></a></div></article>
           <article className="resource-card resource-card-book">
             <a className="resource-cover" href="https://www.amazon.com/MASTERING-ART-COACHING-PADEL-Methodology-ebook/dp/B0H8R4336Q/" target="_blank" rel="noreferrer" aria-label="Purchase Mastering the Art of Coaching Padel">
               <img src="/assets/resources/mastering-coaching-padel-cover.webp" alt="Mastering the Art of Coaching Padel book by Julian Wortelboer" width="1066" height="1600" loading="lazy" />

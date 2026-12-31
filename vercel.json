@@ -346,6 +346,25 @@
     {
       "source": "/insights/physical-engine-for-padel-players",
       "destination": "/article-physical-engine.html"
+    },
+    {
+      "source": "/padel-club-investment-guide",
+      "destination": "/padel-investment-guide.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/resources/10-costliest-mistakes-opening-a-padel-club.pdf",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"10-costliest-mistakes-opening-a-padel-club.pdf\""
+        }
+      ]
     }
   ]
 }
