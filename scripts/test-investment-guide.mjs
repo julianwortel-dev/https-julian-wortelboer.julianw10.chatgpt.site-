@@ -22,7 +22,7 @@ global.fetch=async(url,opts)=>{
  return {ok:true};
 };
 const result=await send({body:new URLSearchParams(fields).toString()});
-assert.equal(result.code,200);assert.match(result.body,/10-costliest-mistakes-opening-a-padel-club.pdf/);assert.equal(result.headers['Cache-Control'],'no-store');assert.equal(callCount,1);
+assert.equal(result.code,303);assert.equal(result.headers.Location,'/guide-request-complete.html');assert.match(result.body,/10-costliest-mistakes-opening-a-padel-club.pdf/);assert.equal(result.headers['Cache-Control'],'no-store');assert.equal(callCount,1);
 assert.equal((await send({body:{...fields,website:'bot'}})).code,200);assert.equal(callCount,1);
 global.fetch=async()=>({ok:false,status:403,json:async()=>({name:'validation_error'})});
 const failed=await send();assert.equal(failed.code,502);assert.match(failed.body,/Download the PDF now/);assert.match(failed.body,/not been confirmed/);

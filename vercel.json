@@ -365,6 +365,19 @@
           "value": "attachment; filename=\"10-costliest-mistakes-opening-a-padel-club.pdf\""
         }
       ]
+    },
+    {
+      "source": "/guide-request-complete.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
     }
   ]
 }

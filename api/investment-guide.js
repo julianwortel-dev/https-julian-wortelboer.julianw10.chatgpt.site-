@@ -41,6 +41,7 @@ export default async function handler(req,res){
       console.warn('Investment guide: Resend HTTP '+response.status+' ('+errorName+')');
       return reply(502,'We could not confirm your request','Your contact details have not been confirmed. Please try again later, or download a copy below.',false,true);
     }
-    return reply(200,'Your guide is ready.','Thank you for your interest. Download the free PDF and use the readiness assessment to identify your next decisions.',true);
+    res.setHeader('Location','/guide-request-complete.html');
+    return res.status(303).send(page('Your guide is ready.','Thank you for your interest. Download the free PDF and use the readiness assessment to identify your next decisions.',true));
   } catch(error) {console.warn('Investment guide: email transport failure ('+(error?.name==='TimeoutError'?'timeout':'network')+')');return reply(502,'We could not confirm your request','Your contact details have not been confirmed. Please try again later, or download a copy below.',false,true);}
 }

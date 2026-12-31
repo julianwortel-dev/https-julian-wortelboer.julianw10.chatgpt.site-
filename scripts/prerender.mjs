@@ -54,7 +54,11 @@ try {
   }).join('');
   await writeFile('dist/feed.xml', `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Julian Wortelboer Padel Insights</title><link>${origin}/insights</link><description>Practical insights on padel club strategy, operations, coaching, player development and leadership.</description><language>en-us</language><lastBuildDate>${feedUpdated}</lastBuildDate>${items}</channel></rss>`);
   for (const [path, file] of routes) {
-    const html = await readFile(`dist/${file}`, 'utf8');
+    let html = await readFile(`dist/${file}`, 'utf8');
+    if (process.env.VERCEL_ENV === 'production' && !/name="robots"[^>]+content="[^"]*noindex/i.test(html)) {
+      html = html.replace('</head>', '<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script></head>');
+      await writeFile(`dist/${file}`, html);
+    }
     if ((html.match(/<h1[ >]/g) || []).length !== 1) throw Error(`Expected one H1: ${path}`);
     if (!html.includes(`href="${origin}${path}"`)) throw Error(`Missing canonical: ${path}`);
     const requiredMetadata = ['<title>', 'name="description"', 'name="robots"', 'property="og:title"', 'property="og:description"', 'property="og:url"', 'name="twitter:card"'];
