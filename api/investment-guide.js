@@ -6,15 +6,15 @@ const ROLES = new Set(['Investor','Future club owner','Existing club owner/opera
 const STAGES = new Set(['Exploring an idea','Evaluating a site','Planning or construction','Already operating','Other']);
 const clean = value => typeof value === 'string' ? value.trim() : '';
 const htmlEscape = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
-function page(title,message,success=false){
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>'+title+' | Julian Wortelboer</title><style>*{box-sizing:border-box}body{background:#f5f2eb;color:#171717;font:17px/1.6 Arial,sans-serif;margin:0;padding:7vh 20px}main{max-width:700px;margin:auto;border-top:7px solid #ffc638;background:#fff;padding:clamp(24px,5vw,52px)}h1{font-size:clamp(32px,5vw,53px);line-height:1.05;letter-spacing:-.04em;margin:.5em 0}p{margin:1em 0}a.btn{display:inline-block;background:#ffc638;padding:14px 20px;font-weight:bold;text-decoration:none;color:#171717;margin:10px 0}a{color:inherit}hr{border:0;border-top:1px solid #ddd;margin:30px 0}.label{font-size:12px;letter-spacing:.13em;font-weight:bold;text-transform:uppercase}</style></head><body><main><p class="label">Julian Wortelboer · The Padel Business Series</p><h1>'+title+'</h1><p>'+message+'</p>'+(success?'<a class="btn" href="'+GUIDE+'" download>Download the PDF →</a><hr><h2>Ready for the next step?</h2><p>Take the complimentary <a href="/padel-club-growth-roadmap">Padel Club Growth Roadmap</a> or <a href="/contact">discuss your project with Julian</a>.</p>':'<a class="btn" href="'+PAGE+'">Return to the guide</a><p>Still having trouble? <a href="/contact">Contact Julian</a>.</p>')+'<p><a href="/">Back to home</a></p></main></body></html>';
+function page(title,message,success=false,downloadFallback=false){
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>'+title+' | Julian Wortelboer</title><style>*{box-sizing:border-box}body{background:#f5f2eb;color:#171717;font:17px/1.6 Arial,sans-serif;margin:0;padding:7vh 20px}main{max-width:700px;margin:auto;border-top:7px solid #ffc638;background:#fff;padding:clamp(24px,5vw,52px)}h1{font-size:clamp(32px,5vw,53px);line-height:1.05;letter-spacing:-.04em;margin:.5em 0}p{margin:1em 0}a.btn{display:inline-block;background:#ffc638;padding:14px 20px;font-weight:bold;text-decoration:none;color:#171717;margin:10px 0}a{color:inherit}hr{border:0;border-top:1px solid #ddd;margin:30px 0}.label{font-size:12px;letter-spacing:.13em;font-weight:bold;text-transform:uppercase}</style></head><body><main><p class="label">Julian Wortelboer · The Padel Business Series</p><h1>'+title+'</h1><p>'+message+'</p>'+(success?'<a class="btn" href="'+GUIDE+'" download>Download the PDF →</a><hr><h2>Ready for the next step?</h2><p>Take the complimentary <a href="/padel-club-growth-roadmap">Padel Club Growth Roadmap</a> or <a href="/contact">discuss your project with Julian</a>.</p>':'<a class="btn" href="'+PAGE+'">Return to the guide</a>'+(downloadFallback?'<p>We still want you to have the resource. <a href="'+GUIDE+'" download>Download the PDF now</a>; if you want to discuss your project, please <a href="/contact">contact Julian directly</a>.</p>':'<p>Still having trouble? <a href="/contact">Contact Julian</a>.</p>'))+'<p><a href="/">Back to home</a></p></main></body></html>';
 }
 export default async function handler(req,res){
   res.setHeader('Content-Type','text/html; charset=utf-8');
   res.setHeader('Cache-Control','no-store');
   res.setHeader('X-Robots-Tag','noindex');
   res.setHeader('X-Content-Type-Options','nosniff');
-  const reply=(status,title,message,success=false)=>res.status(status).send(page(title,message,success));
+  const reply=(status,title,message,success=false,downloadFallback=false)=>res.status(status).send(page(title,message,success,downloadFallback));
   if(req.method!=='POST') {res.setHeader('Allow','POST');return reply(405,'Get the free guide','Please complete the guide request form.');}
   const host=clean(req.headers.host).toLowerCase();
   const preview=process.env.VERCEL_ENV!=='production' && /^https-julian-wortelboer-julianw10-[a-z0-9-]+\.vercel\.app$/.test(host);
@@ -27,7 +27,7 @@ export default async function handler(req,res){
   if(clean(body.website))return reply(200,'Your guide is ready','Download your copy below.',true);
   if(values.name.length<2||values.name.length>120||values.email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)||!ROLES.has(values.role)||!STAGES.has(values.stage)||values.location.length<1||values.location.length>120||body.consent!=='yes')return reply(400,'Please check your details','Complete your name, email, role, project stage, location and consent.');
   const apiKey=process.env.RESEND_API_KEY;
-  if(!apiKey)return reply(503,'Guide requests are being configured','Please try again shortly, or contact Julian directly.');
+  if(!apiKey){console.warn('Investment guide: missing Resend configuration');return reply(503,'Guide requests are being configured','Your contact details have not been received. You can still download the guide below.',false,true);}
   const reviewEmail=process.env.ROADMAP_REVIEW_EMAIL||'julianwortel@gmail.com';
   const fromEmail=process.env.ROADMAP_FROM_EMAIL||'Padel Club Growth Roadmap <roadmap@julianwortelboer.com>';
   const leadId=createHash('sha256').update(JSON.stringify(values)+'|'+new Date().toISOString().slice(0,10)).digest('hex');
@@ -35,7 +35,12 @@ export default async function handler(req,res){
   const message='<div style="font:16px/1.5 Arial,sans-serif;max-width:650px"><div style="background:#ffc638;padding:20px"><h1 style="margin:0">New padel investment guide lead</h1></div><p>A visitor requested The 10 Costliest Mistakes When Opening a Padel Club.</p><table style="width:100%;border-collapse:collapse">'+rows+'</table><p>Consent: guide delivery and project-related follow-up only. No newsletter subscription.</p><p>Source: julianwortelboer.com/padel-club-investment-guide</p></div>';
   try {
     const response=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+apiKey,'Content-Type':'application/json','Idempotency-Key':'investment-guide-'+leadId},body:JSON.stringify({from:fromEmail,to:[reviewEmail],reply_to:values.email,subject:'New padel investment guide lead',html:message}),signal:AbortSignal.timeout(9000)});
-    if(!response.ok)throw Error('Email provider rejected request');
+    if(!response.ok){
+      let errorName='unknown';
+      try{const error=await response.json();if(typeof error.name==='string' && /^[a-z_]{1,64}$/.test(error.name))errorName=error.name;}catch{}
+      console.warn('Investment guide: Resend HTTP '+response.status+' ('+errorName+')');
+      return reply(502,'We could not confirm your request','Your contact details have not been confirmed. Please try again later, or download a copy below.',false,true);
+    }
     return reply(200,'Your guide is ready.','Thank you for your interest. Download the free PDF and use the readiness assessment to identify your next decisions.',true);
-  } catch {return reply(502,'We could not complete your request','Please try again shortly. Your guide request has not been confirmed.');}
+  } catch(error) {console.warn('Investment guide: email transport failure ('+(error?.name==='TimeoutError'?'timeout':'network')+')');return reply(502,'We could not confirm your request','Your contact details have not been confirmed. Please try again later, or download a copy below.',false,true);}
 }

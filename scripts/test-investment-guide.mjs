@@ -24,6 +24,6 @@ global.fetch=async(url,opts)=>{
 const result=await send({body:new URLSearchParams(fields).toString()});
 assert.equal(result.code,200);assert.match(result.body,/10-costliest-mistakes-opening-a-padel-club.pdf/);assert.equal(result.headers['Cache-Control'],'no-store');assert.equal(callCount,1);
 assert.equal((await send({body:{...fields,website:'bot'}})).code,200);assert.equal(callCount,1);
-global.fetch=async()=>({ok:false});
-assert.equal((await send()).code,502);
+global.fetch=async()=>({ok:false,status:403,json:async()=>({name:'validation_error'})});
+const failed=await send();assert.equal(failed.code,502);assert.match(failed.body,/Download the PDF now/);assert.match(failed.body,/not been confirmed/);
 console.log('PASS: method, origin, consent, validation, missing config, email capture, download, bot trap and provider failure');
