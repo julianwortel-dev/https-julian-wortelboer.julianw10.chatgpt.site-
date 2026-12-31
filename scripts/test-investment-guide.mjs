@@ -18,12 +18,12 @@ process.env.RESEND_API_KEY='mock-test-key';
 let callCount=0;
 global.fetch=async(url,opts)=>{
  callCount++; assert.equal(url,'https://api.resend.com/emails');
- const d=JSON.parse(opts.body);assert.equal(d.to[0],'owner@example.com');assert.equal(d.reply_to,fields.email);assert.match(d.html,/Example User/);assert.match(d.html,/No newsletter subscription/);
+ const d=JSON.parse(opts.body);if(callCount===1){assert.equal(d.to[0],'owner@example.com');assert.equal(d.reply_to,fields.email);assert.match(d.html,/Example User/);assert.match(d.html,/No newsletter subscription/);}else{assert.equal(d.to[0],fields.email);assert.match(d.html,/Download your free PDF/);assert.match(d.html,/not been subscribed to a newsletter/);}
  return {ok:true};
 };
 const result=await send({body:new URLSearchParams(fields).toString()});
-assert.equal(result.code,200);assert.match(result.body,/10-costliest-mistakes-opening-a-padel-club.pdf/);assert.equal(result.headers['Cache-Control'],'no-store');assert.equal(callCount,1);
-assert.equal((await send({body:{...fields,website:'bot'}})).code,200);assert.equal(callCount,1);
+assert.equal(result.code,200);assert.match(result.body,/10-costliest-mistakes-opening-a-padel-club.pdf/);assert.equal(result.headers['Cache-Control'],'no-store');assert.equal(callCount,2);
+assert.equal((await send({body:{...fields,website:'bot'}})).code,200);assert.equal(callCount,2);
 global.fetch=async()=>({ok:false});
 assert.equal((await send()).code,502);
-console.log('PASS: method, origin, consent, validation, missing config, email capture, download, bot trap and provider failure');
+console.log('PASS: method, origin, consent, validation, missing config, lead capture, requested email delivery, instant download, bot trap and provider failure');

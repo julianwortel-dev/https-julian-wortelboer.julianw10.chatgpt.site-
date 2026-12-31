@@ -36,6 +36,16 @@ export default async function handler(req,res){
   try {
     const response=await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+apiKey,'Content-Type':'application/json','Idempotency-Key':'investment-guide-'+leadId},body:JSON.stringify({from:fromEmail,to:[reviewEmail],reply_to:values.email,subject:'New padel investment guide lead',html:message}),signal:AbortSignal.timeout(9000)});
     if(!response.ok)throw Error('Email provider rejected request');
+    // The guide is delivered on-screen even if the optional transactional email is delayed.
+    // This is a requested resource email, not newsletter or marketing enrollment.
+    const origin='https://www.julianwortelboer.com';
+    const guideUrl=origin+GUIDE;
+    const deliveryHtml='<div style="font:16px/1.6 Arial,sans-serif;max-width:650px"><h1>Your padel club investment guide</h1><p>Hello '+htmlEscape(values.name)+',</p><p>Thank you for requesting <strong>The 10 Costliest Mistakes When Opening a Padel Club</strong>.</p><p><a href="'+guideUrl+'" style="display:inline-block;background:#ffc638;color:#171717;font-weight:bold;padding:14px 20px;text-decoration:none">Download your free PDF</a></p><p>The guide includes a 20-question readiness assessment. When you are ready, explore the <a href="'+origin+'/padel-club-growth-roadmap">Padel Club Growth Roadmap</a>.</p><p>Julian Wortelboer<br>Chief Padel Officer &amp; Business Development, ICON Padel Club<br>Co-Founder, Padel Smash Academy &amp; Padel Smash TV</p><p style="font-size:12px;color:#666">You received this one-time email because you requested the guide. You have not been subscribed to a newsletter.</p></div>';
+    try {
+      await fetch('https://api.resend.com/emails',{method:'POST',headers:{Authorization:'Bearer '+apiKey,'Content-Type':'application/json','Idempotency-Key':'investment-guide-delivery-'+leadId},body:JSON.stringify({from:fromEmail,to:[values.email],subject:'Your free padel club investment guide',html:deliveryHtml}),signal:AbortSignal.timeout(9000)});
+    } catch {
+      // Do not block the requested download if the email service is unavailable.
+    }
     return reply(200,'Your guide is ready.','Thank you for your interest. Download the free PDF and use the readiness assessment to identify your next decisions.',true);
   } catch {return reply(502,'We could not complete your request','Please try again shortly. Your guide request has not been confirmed.');}
 }
