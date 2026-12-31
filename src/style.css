@@ -401,3 +401,6 @@ footer>div:last-child { display:flex; flex-wrap:wrap; gap:10px 20px; justify-con
 @media (max-width: 560px) { .newsletter-kit-form { padding: 14px; } }
 
 .newsletter-platform-link{margin-top:15px!important;font-size:.88rem!important}.newsletter-platform-link a{display:inline-flex;align-items:center;gap:6px;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+
+/* Investment guide feature */
+.resource-card-guide{grid-column:1/-1;min-height:360px;grid-template-columns:minmax(180px,32%) 1fr}.resource-card-guide .resource-cover{background:#e5dfd1}.resource-card-guide .resource-cover img{max-height:360px;width:auto;max-width:100%}.resource-card-guide .resource-copy h3{max-width:760px}.hero-actions{flex-wrap:wrap}@media (max-width:560px){.resource-card-guide{grid-template-columns:1fr;min-height:auto}.resource-card-guide .resource-cover img{max-height:100%}}
